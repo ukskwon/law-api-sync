@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03 00:38",
+ "fetched": "2026-12-04 05:11",
  "regs": {
   "law": {
    "mst": "291447",
@@ -147,7 +147,7 @@
    "name": "산업안전보건법 시행규칙",
    "promul": "20261202",
    "promulNo": "00488",
-   "enforce": "20261202",
+   "enforce": "20261203",
    "kind": "고용노동부령",
    "rev": "일부개정",
    "rows": [
@@ -155,11 +155,10 @@
      "292337",
      "20261202",
      "00488",
-     "20261202",
+     "20261203",
      "현행"
     ]
    ],
-   "enforceBody": "20261203",
    "target": "law"
   },
   "safety": {
@@ -209,7 +208,7 @@
    "promul": "20250212",
    "promulNo": "2025-11",
    "enforce": "20250212",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -220,7 +219,7 @@
    "promul": "20261104",
    "promulNo": "2026-73",
    "enforce": "20261104",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "전부개정",
    "target": "admrul"
   },
@@ -231,7 +230,7 @@
    "promul": "20251127",
    "promulNo": "2025-77",
    "enforce": "20251127",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -242,7 +241,7 @@
    "promul": "20220112",
    "promulNo": "2022-9",
    "enforce": "20220116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -253,7 +252,7 @@
    "promul": "20200106",
    "promulNo": "2020-15",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -264,7 +263,7 @@
    "promul": "20200114",
    "promulNo": "2020-48",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -275,7 +274,7 @@
    "promul": "20260424",
    "promulNo": "2026-26",
    "enforce": "20260424",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -286,7 +285,7 @@
    "promul": "20260424",
    "promulNo": "2026-25",
    "enforce": "20260424",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -297,7 +296,7 @@
    "promul": "20250530",
    "promulNo": "2025-30",
    "enforce": "20250530",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -308,7 +307,7 @@
    "promul": "20231006",
    "promulNo": "2023-50",
    "enforce": "20231012",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -319,7 +318,7 @@
    "promul": "20240628",
    "promulNo": "2024-35",
    "enforce": "20240701",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -330,7 +329,7 @@
    "promul": "20200107",
    "promulNo": "2020-2",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -341,7 +340,7 @@
    "promul": "20230831",
    "promulNo": "2023-45",
    "enforce": "20240101",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -352,7 +351,7 @@
    "promul": "20200107",
    "promulNo": "2020-8",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -363,7 +362,7 @@
    "promul": "20230901",
    "promulNo": "2023-46",
    "enforce": "20230901",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -374,7 +373,7 @@
    "promul": "20200115",
    "promulNo": "2020-37",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -385,7 +384,7 @@
    "promul": "20200115",
    "promulNo": "2020-38",
    "enforce": "20200115",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -396,7 +395,7 @@
    "promul": "20210311",
    "promulNo": "2021-22",
    "enforce": "20210311",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -407,7 +406,7 @@
    "promul": "20220830",
    "promulNo": "2022-70",
    "enforce": "20220830",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -418,7 +417,7 @@
    "promul": "20231218",
    "promulNo": "2023-64",
    "enforce": "20231218",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -429,7 +428,7 @@
    "promul": "20200115",
    "promulNo": "2020-36",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -440,7 +439,7 @@
    "promul": "20220830",
    "promulNo": "2022-69",
    "enforce": "20220830",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -451,7 +450,7 @@
    "promul": "20260626",
    "promulNo": "2026-49",
    "enforce": "20260626",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -462,7 +461,7 @@
    "promul": "20260626",
    "promulNo": "2026-50",
    "enforce": "20260626",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -473,7 +472,7 @@
    "promul": "20251230",
    "promulNo": "2025-131",
    "enforce": "20260101",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -484,7 +483,7 @@
    "promul": "20200115",
    "promulNo": "2020-44",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -495,7 +494,7 @@
    "promul": "20200106",
    "promulNo": "2020-12",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -506,7 +505,7 @@
    "promul": "20200115",
    "promulNo": "2020-61",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -517,7 +516,7 @@
    "promul": "20240123",
    "promulNo": "2024-7",
    "enforce": "20240127",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -528,7 +527,7 @@
    "promul": "20200114",
    "promulNo": "2020-54",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -539,7 +538,7 @@
    "promul": "20251230",
    "promulNo": "2025-129",
    "enforce": "20260101",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -550,7 +549,7 @@
    "promul": "20251230",
    "promulNo": "2025-122",
    "enforce": "20260101",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -561,7 +560,7 @@
    "promul": "20261124",
    "promulNo": "2026-75",
    "enforce": "20261130",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -572,7 +571,7 @@
    "promul": "20200115",
    "promulNo": "2020-59",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -583,7 +582,7 @@
    "promul": "20260529",
    "promulNo": "2026-38",
    "enforce": "20260601",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "제정",
    "target": "admrul"
   },
@@ -594,7 +593,7 @@
    "promul": "20260304",
    "promulNo": "2026-16",
    "enforce": "20260304",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -605,7 +604,7 @@
    "promul": "20261012",
    "promulNo": "2026-70",
    "enforce": "20261012",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -616,7 +615,7 @@
    "promul": "20200107",
    "promulNo": "2020-1",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -627,7 +626,7 @@
    "promul": "20200109",
    "promulNo": "2020-20",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -638,7 +637,7 @@
    "promul": "20260311",
    "promulNo": "2026-17",
    "enforce": "20260311",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "제정",
    "target": "admrul"
   },
@@ -649,7 +648,7 @@
    "promul": "20251001",
    "promulNo": "2025-165,2025-54,2025-549",
    "enforce": "20251007",
-   "kind": "고시",
+   "kind": "환경부고시,고용노동부고시,국토교통부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -660,7 +659,7 @@
    "promul": "20251001",
    "promulNo": "2025-165,2025-72",
    "enforce": "20251001",
-   "kind": "고시",
+   "kind": "환경부고시,고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -671,7 +670,7 @@
    "promul": "20240628",
    "promulNo": "2024-37",
    "enforce": "20240628",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -682,7 +681,7 @@
    "promul": "20200107",
    "promulNo": "2020-3",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -693,7 +692,7 @@
    "promul": "20230701",
    "promulNo": "2023-35",
    "enforce": "20230701",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -704,7 +703,7 @@
    "promul": "20230701",
    "promulNo": "2023-34",
    "enforce": "20230701",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "전부개정",
    "target": "admrul"
   },
@@ -715,7 +714,7 @@
    "promul": "20200107",
    "promulNo": "2020-7",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -726,7 +725,7 @@
    "promul": "20251201",
    "promulNo": "2025-78",
    "enforce": "20251201",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "전부개정",
    "target": "admrul"
   },
@@ -737,7 +736,7 @@
    "promul": "20230701",
    "promulNo": "2023-36",
    "enforce": "20230701",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -748,7 +747,7 @@
    "promul": "20200107",
    "promulNo": "2020-11",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -759,7 +758,7 @@
    "promul": "20200116",
    "promulNo": "2020-26",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -770,7 +769,7 @@
    "promul": "20250804",
    "promulNo": "2025-48",
    "enforce": "20250804",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -781,7 +780,7 @@
    "promul": "20200106",
    "promulNo": "2020-17",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -792,7 +791,7 @@
    "promul": "20200114",
    "promulNo": "2020-49",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -803,7 +802,7 @@
    "promul": "20200116",
    "promulNo": "2020-23",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -814,7 +813,7 @@
    "promul": "20200114",
    "promulNo": "2020-51",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -825,7 +824,7 @@
    "promul": "20200116",
    "promulNo": "2020-27",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -836,7 +835,7 @@
    "promul": "20200115",
    "promulNo": "2020-32",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -847,7 +846,7 @@
    "promul": "20200114",
    "promulNo": "2020-50",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -858,7 +857,7 @@
    "promul": "20200116",
    "promulNo": "2020-28",
    "enforce": "20200116",
-   "kind": "고시",
+   "kind": "고용노동부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -869,7 +868,7 @@
    "promul": "20261127",
    "promulNo": "252",
    "enforce": "20261130",
-   "kind": "예규",
+   "kind": "고용노동부예규",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -880,7 +879,7 @@
    "promul": "20230103",
    "promulNo": "203",
    "enforce": "20230103",
-   "kind": "예규",
+   "kind": "고용노동부예규",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -891,7 +890,7 @@
    "promul": "20241227",
    "promulNo": "231",
    "enforce": "20250101",
-   "kind": "예규",
+   "kind": "고용노동부예규",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -902,7 +901,7 @@
    "promul": "20200115",
    "promulNo": "167",
    "enforce": "20200116",
-   "kind": "예규",
+   "kind": "고용노동부예규",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -913,7 +912,7 @@
    "promul": "20200106",
    "promulNo": "161",
    "enforce": "20200116",
-   "kind": "예규",
+   "kind": "고용노동부예규",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -924,7 +923,7 @@
    "promul": "20240227",
    "promulNo": "224",
    "enforce": "20240227",
-   "kind": "예규",
+   "kind": "고용노동부예규",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -935,7 +934,7 @@
    "promul": "20230428",
    "promulNo": "204",
    "enforce": "20230428",
-   "kind": "예규",
+   "kind": "고용노동부예규",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -946,7 +945,7 @@
    "promul": "20220502",
    "promulNo": "194",
    "enforce": "20220502",
-   "kind": "예규",
+   "kind": "고용노동부예규",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -957,7 +956,7 @@
    "promul": "20260303",
    "promulNo": "246",
    "enforce": "20260303",
-   "kind": "예규",
+   "kind": "고용노동부예규",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -968,7 +967,7 @@
    "promul": "20240528",
    "promulNo": "228",
    "enforce": "20240528",
-   "kind": "예규",
+   "kind": "고용노동부예규",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -979,7 +978,7 @@
    "promul": "20251222",
    "promulNo": "242",
    "enforce": "20251222",
-   "kind": "예규",
+   "kind": "고용노동부예규",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -990,7 +989,7 @@
    "promul": "20240906",
    "promulNo": "521",
    "enforce": "20240906",
-   "kind": "훈령",
+   "kind": "고용노동부훈령",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -1001,7 +1000,7 @@
    "promul": "20240626",
    "promulNo": "517",
    "enforce": "20240701",
-   "kind": "훈령",
+   "kind": "고용노동부훈령",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -1012,7 +1011,7 @@
    "promul": "20230508",
    "promulNo": "455",
    "enforce": "20230508",
-   "kind": "훈령",
+   "kind": "고용노동부훈령",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -1023,7 +1022,7 @@
    "promul": "20230530",
    "promulNo": "457",
    "enforce": "20230530",
-   "kind": "훈령",
+   "kind": "고용노동부훈령",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -1174,7 +1173,7 @@
    "promul": "20221220",
    "promulNo": "2022-791",
    "enforce": "20230101",
-   "kind": "고시",
+   "kind": "국토교통부고시",
    "rev": "일부개정",
    "target": "admrul"
   },
@@ -1185,7 +1184,7 @@
    "promul": "20260708",
    "promulNo": "2026-360",
    "enforce": "20260708",
-   "kind": "고시",
+   "kind": "국토교통부고시",
    "rev": "타법개정",
    "target": "admrul"
   },
@@ -1196,7 +1195,7 @@
    "promul": "20241231",
    "promulNo": "2024-1021",
    "enforce": "20250106",
-   "kind": "고시",
+   "kind": "국토교통부고시",
    "rev": "일부개정",
    "target": "admrul"
   }
