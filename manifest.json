@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08 15:27",
+ "fetched": "2026-12-09 13:07",
  "regs": {
   "law": {
    "mst": "285379",
@@ -19,7 +19,6 @@
      "현행"
     ]
    ],
-   "enforceBody": "20261208",
    "target": "law"
   },
   "sapa": {
@@ -60,7 +59,6 @@
      "현행"
     ]
    ],
-   "enforceBody": "20261208",
    "target": "law"
   },
   "decree": {
@@ -81,7 +79,6 @@
      "현행"
     ]
    ],
-   "enforceBody": "20261208",
    "target": "law"
   },
   "sapad": {
@@ -162,7 +159,6 @@
      "현행"
     ]
    ],
-   "enforceBody": "20261208",
    "target": "law"
   },
   "safety": {
