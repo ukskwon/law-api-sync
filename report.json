@@ -1,7 +1,12 @@
 {
- "fetched": "2026-12-16 17:56",
+ "fetched": "2026-12-17 09:56",
  "changed": [],
  "fails": [
+  {
+   "key": "law",
+   "name": "산업안전보건법",
+   "why": "lawSearch.do: <urlopen error [Errno -5] No address associated with hostname>"
+  },
   {
    "key": "k_lsi",
    "name": "근로감독관규정",
