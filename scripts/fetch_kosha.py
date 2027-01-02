@@ -1,7 +1,7 @@
 # 공공데이터포털의 안전보건공단 API 4종을 받아 kosha/ 에 저장한다.
 # 환경변수 DATA_GO_KR_KEY: 공공데이터포털 인증키(일반·인코딩 키 모두 가능). 저장소 Secrets 에만 둔다.
 # 평소에는 새 글만 받고, 월요일·첫 실행·FULL=true 일 때 전체를 다시 받는다.
-import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone, timedelta
 
 KEY = urllib.parse.unquote(os.environ.get('DATA_GO_KR_KEY', '').strip())
@@ -14,7 +14,7 @@ APIS = [  # 저장 이름, 이름, 경로, 고정값, 추가 변수 묶음, 새 
     ('death', '사고사망 게시판', 'news_api02/getNews_api02', 1040, [{}], True),
     ('cases', '국내재해사례', 'disaster_api02/getdisaster_api02', 1060, [{}], True),
     ('guide', '기술지원규정', 'koshaguide/getKoshaGuide', 1050, [{}], False),
-    ('sif', '고위험요인(SIF)', 'sifArchive/view', 1170, [{'cateSeCd': c, 'disasterOverview': ''} for c in '12345'], False),
+    ('sif', '고위험요인(SIF)', 'sifArchive/view', 1170, [{'cateSeCd': c, 'disasterOverview': w} for c in '12345' for w in ['중', '재해']], False),
 ]
 
 class Stop(Exception): pass
@@ -47,11 +47,14 @@ def get(path, **q):
         time.sleep(WAIT * 10 * (i + 1))
     raise Stop(last)
 
+def clean(r):  # 본문의 HTML 서식과 그림을 빼고 글만 남긴다
+    return {k: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', v))).strip() if isinstance(v, str) else v for k, v in r.items()}
+
 def items(b):
     x = b.get('items') if isinstance(b, dict) else b
     if isinstance(x, dict): x = x.get('item', x)
     if isinstance(x, dict): x = [x]
-    return [i for i in x or [] if isinstance(i, dict)] if isinstance(x, list) else []
+    return [clean(i) for i in x or [] if isinstance(i, dict)] if isinstance(x, list) else []
 
 sig = lambda r: json.dumps(r, ensure_ascii=False, sort_keys=True)
 
