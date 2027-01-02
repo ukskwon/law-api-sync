@@ -11,10 +11,10 @@ NOW = datetime.now(timezone(timedelta(hours=9)))
 FULL = os.environ.get('FULL', '').lower() == 'true' or NOW.weekday() == 0
 ROWS, MAXPAGE = 100, 150
 APIS = [  # 저장 이름, 이름, 경로, 고정값, 추가 변수 묶음, 새 글만 받기 가능
-    ('death', '사고사망 게시판', 'news_api02', 1040, [{}], True),
-    ('cases', '국내재해사례', 'disaster_api02', 1060, [{}], True),
-    ('guide', '기술지원규정', 'koshaguide', 1050, [{}], False),
-    ('sif', '고위험요인(SIF)', 'sifArchive', 1170, [{'cateSeCd': c, 'disasterOverview': ''} for c in '12345'], False),
+    ('death', '사고사망 게시판', 'news_api02/getNews_api02', 1040, [{}], True),
+    ('cases', '국내재해사례', 'disaster_api02/getdisaster_api02', 1060, [{}], True),
+    ('guide', '기술지원규정', 'koshaguide/getKoshaGuide', 1050, [{}], False),
+    ('sif', '고위험요인(SIF)', 'sifArchive/view', 1170, [{'cateSeCd': c, 'disasterOverview': ''} for c in '12345'], False),
 ]
 
 class Stop(Exception): pass
@@ -36,6 +36,7 @@ def get(path, **q):
             except ValueError: raise Stop('JSON 이 아닌 응답: ' + hide(t))
             d = d.get('response', d) if isinstance(d, dict) else {}
             h = d.get('header') or {}
+            if str(h.get('resultCode')) in ('3', '03'): return {}  # 자료 없음
             if str(h.get('resultCode', '00')) not in ('0', '00', '000', '200'): raise Stop('%s %s' % (h.get('resultCode'), hide(h.get('resultMsg'))))
             return d.get('body') or {}
         except urllib.error.HTTPError as e:
@@ -60,7 +61,9 @@ def collect(path, call, extras, known):
         for page in range(1, MAXPAGE + 1):
             b = get(path, callApiId=call, pageNo=page, numOfRows=ROWS, **ex)
             got = items(b); n = int(b.get('totalCount') or 0) if isinstance(b, dict) else 0
-            if page == 1: total += n
+            if page == 1:
+                total += n
+                print('  ', path, ex, '전체', n, '받음', len(got), '응답 항목', sorted(b) if isinstance(b, dict) else type(b).__name__)
             out += [dict(r, **({'cateSeCd': ex['cateSeCd']} if 'cateSeCd' in ex else {})) for r in got]
             time.sleep(WAIT)
             if not got or (n and page * ROWS >= n) or (not n and len(got) < ROWS): break
