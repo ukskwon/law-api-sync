@@ -1,29 +1,56 @@
 {
- "checked": "2027-01-02 23:36",
+ "checked": "2027-01-02 23:50",
  "apis": {
   "death": {
    "name": "사고사망 게시판",
-   "status": "실패",
-   "why": "URLError <urlopen error timed out>",
-   "count": 3049
+   "status": "정상",
+   "count": 3049,
+   "total": 3049,
+   "new": 0,
+   "fields": [
+    "arno",
+    "contents",
+    "keyword"
+   ]
   },
   "cases": {
    "name": "국내재해사례",
    "status": "실패",
-   "why": "URLError <urlopen error timed out>",
+   "why": "HTTP 403 { \"OpenAPI_ServiceResponse\": { \"cmmMsgHeader\": { \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\", \"returnAuthMsg\": \"등록되지 않은 서비스키\", \"returnReasonCode\": \"30\" } } }",
    "count": 0
   },
   "guide": {
    "name": "기술지원규정",
-   "status": "실패",
-   "why": "URLError <urlopen error timed out>",
-   "count": 1039
+   "status": "정상",
+   "count": 1039,
+   "total": 1039,
+   "new": 0,
+   "fields": [
+    "fileDownloadUrl",
+    "techGdlnNm",
+    "techGdlnNo",
+    "techGdlnOfancYmd"
+   ]
   },
   "sif": {
    "name": "고위험요인(SIF)",
-   "status": "실패",
-   "why": "URLError <urlopen error timed out>",
-   "count": 2545
+   "status": "정상",
+   "count": 2567,
+   "total": 6848,
+   "new": 22,
+   "fields": [
+    "cateSeCd",
+    "cateSeNm",
+    "dcrsCntrplnCn",
+    "disasterFactor",
+    "disasterOverview",
+    "disasterType",
+    "orgtNm",
+    "sifLclsfNm",
+    "sifMclsfNm",
+    "sifSclsfNm",
+    "situation"
+   ]
   }
  }
 }
