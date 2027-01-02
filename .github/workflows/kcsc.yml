@@ -1,0 +1,30 @@
+name: 건설기준 개정 확인
+on:
+  schedule:
+    - cron: '37 18 * * 0'   # 매주 월요일 03:37 KST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fetch              # 법령 수집과 동시에 저장하지 않도록 같은 그룹을 쓴다
+  cancel-in-progress: false
+jobs:
+  kcsc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 목록과 개정 여부 확인
+        env:
+          KCSC_API_KEY: ${{ secrets.KCSC_API_KEY }}
+          KCSC_TEXT: ${{ vars.KCSC_TEXT }}   # 본문 저장은 Variables 에 KCSC_TEXT=true 를 넣었을 때만
+        run: python3 scripts/fetch_kcsc.py
+      - name: 바뀐 것만 저장
+        run: |
+          git config user.name "law-api-sync"
+          git config user.email "law-api-sync@users.noreply.github.com"
+          git add -A kcsc
+          if git diff --cached --quiet; then echo "변경 없음"; else git commit -m "건설기준 확인 $(TZ=Asia/Seoul date +%F)" && (git push || (git pull --rebase && git push)); fi
