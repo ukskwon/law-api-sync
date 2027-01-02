@@ -1,12 +1,12 @@
 {
- "checked": "2027-01-02 23:20",
+ "checked": "2027-01-02 23:24",
  "apis": {
   "death": {
    "name": "사고사망 게시판",
    "status": "정상",
    "count": 3049,
    "total": 3049,
-   "new": 0,
+   "new": 3049,
    "fields": [
     "arno",
     "contents",
@@ -24,7 +24,7 @@
    "status": "정상",
    "count": 1039,
    "total": 1039,
-   "new": 0,
+   "new": 10,
    "fields": [
     "fileDownloadUrl",
     "techGdlnNm",
@@ -34,9 +34,23 @@
   },
   "sif": {
    "name": "고위험요인(SIF)",
-   "status": "실패",
-   "why": "14 NO_MANDATORY_REQUEST_PARAMETERS_ERROR",
-   "count": 0
+   "status": "정상",
+   "count": 2545,
+   "total": 4687,
+   "new": 0,
+   "fields": [
+    "cateSeCd",
+    "cateSeNm",
+    "dcrsCntrplnCn",
+    "disasterFactor",
+    "disasterOverview",
+    "disasterType",
+    "orgtNm",
+    "sifLclsfNm",
+    "sifMclsfNm",
+    "sifSclsfNm",
+    "situation"
+   ]
   }
  }
 }
