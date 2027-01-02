@@ -8,6 +8,9 @@ on:
         description: '전체 다시 받기'
         type: boolean
         default: false
+      probe:
+        description: 'SIF 업종 코드 시험(공백 구분, 보통은 비워 둠)'
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -26,6 +29,7 @@ jobs:
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
           FULL: ${{ github.event.inputs.full }}
+          PROBE: ${{ github.event.inputs.probe }}
         run: python3 scripts/fetch_kosha.py
       - name: 바뀐 것만 저장
         if: always()

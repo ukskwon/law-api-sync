@@ -76,8 +76,15 @@ def collect(path, call, extras, known):
         if sig(r) not in seen: seen.add(sig(r)); uniq.append(r)
     return uniq, total
 
+def probe():  # SIF 업종 코드 확인용: 코드마다 1건만 물어 건수를 적는다(저장하지 않음)
+    for c in os.environ['PROBE'].split():
+        try: b = get('sifArchive/view', callApiId=1170, cateSeCd=c, disasterOverview='작업', pageNo=1, numOfRows=1); print('코드', c, b.get('totalCount'), [i.get('cateSeNm') for i in items(b)])
+        except Stop as e: print('코드', c, '실패', e)
+        time.sleep(WAIT)
+
 def main():
     if not KEY: sys.exit('DATA_GO_KR_KEY 가 비어 있습니다. Secrets 의 이름이 DATA_GO_KR_KEY 인지 확인하세요.')
+    if os.environ.get('PROBE'): return probe()
     os.makedirs('kosha', exist_ok=True); rep = {'checked': NOW.strftime('%Y-%m-%d %H:%M'), 'apis': {}}
     for key, name, path, call, extras, inc in APIS:
         p = 'kosha/%s.json' % key
