@@ -1,28 +1,41 @@
 {
- "checked": "2027-01-02 23:18",
+ "checked": "2027-01-02 23:20",
  "apis": {
   "death": {
    "name": "사고사망 게시판",
-   "status": "실패",
-   "why": "HTTP 400 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <OpenAPI_ServiceResponse> <cmmMsgHeader> <errMsg>NO_OPENAPI_SERVICE_ERROR</errMsg> <returnAuthMsg>해당 오픈API 서비스가 없거나 폐기됨</returnAuthMsg> <returnReasonCode>12</returnReasonCode> </cmmMsgHeader> </OpenAPI_ServiceResponse>",
-   "count": 0
+   "status": "정상",
+   "count": 3049,
+   "total": 3049,
+   "new": 0,
+   "fields": [
+    "arno",
+    "contents",
+    "keyword"
+   ]
   },
   "cases": {
    "name": "국내재해사례",
    "status": "실패",
-   "why": "HTTP 400 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <OpenAPI_ServiceResponse> <cmmMsgHeader> <errMsg>NO_OPENAPI_SERVICE_ERROR</errMsg> <returnAuthMsg>해당 오픈API 서비스가 없거나 폐기됨</returnAuthMsg> <returnReasonCode>12</returnReasonCode> </cmmMsgHeader> </OpenAPI_ServiceResponse>",
+   "why": "HTTP 403 { \"OpenAPI_ServiceResponse\": { \"cmmMsgHeader\": { \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\", \"returnAuthMsg\": \"등록되지 않은 서비스키\", \"returnReasonCode\": \"30\" } } }",
    "count": 0
   },
   "guide": {
    "name": "기술지원규정",
-   "status": "실패",
-   "why": "HTTP 400 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <OpenAPI_ServiceResponse> <cmmMsgHeader> <errMsg>NO_OPENAPI_SERVICE_ERROR</errMsg> <returnAuthMsg>해당 오픈API 서비스가 없거나 폐기됨</returnAuthMsg> <returnReasonCode>12</returnReasonCode> </cmmMsgHeader> </OpenAPI_ServiceResponse>",
-   "count": 0
+   "status": "정상",
+   "count": 1039,
+   "total": 1039,
+   "new": 0,
+   "fields": [
+    "fileDownloadUrl",
+    "techGdlnNm",
+    "techGdlnNo",
+    "techGdlnOfancYmd"
+   ]
   },
   "sif": {
    "name": "고위험요인(SIF)",
    "status": "실패",
-   "why": "HTTP 400 <?xml version=\"1.0\" encoding=\"UTF-8\"?> <OpenAPI_ServiceResponse> <cmmMsgHeader> <errMsg>NO_OPENAPI_SERVICE_ERROR</errMsg> <returnAuthMsg>해당 오픈API 서비스가 없거나 폐기됨</returnAuthMsg> <returnReasonCode>12</returnReasonCode> </cmmMsgHeader> </OpenAPI_ServiceResponse>",
+   "why": "14 NO_MANDATORY_REQUEST_PARAMETERS_ERROR",
    "count": 0
   }
  }
